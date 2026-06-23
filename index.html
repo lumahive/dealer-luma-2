@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Luma Space Auto - Premium Family Car Dealer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "on-primary": "#ffffff",
+                            "error-container": "#ffdad6",
+                            "on-primary-fixed": "#241a00",
+                            "silver-metallic": "#C0C0C0",
+                            "secondary": "#2559bd",
+                            "charcoal-text": "#0A0A0A",
+                            "on-background": "#1e1b13",
+                            "on-tertiary-fixed": "#1b1d0e",
+                            "surface-dim": "#e1d9cb",
+                            "surface-variant": "#e9e2d3",
+                            "on-error-container": "#93000a",
+                            "secondary-container": "#6c98ff",
+                            "on-surface": "#1e1b13",
+                            "on-secondary-container": "#002f76",
+                            "on-tertiary-container": "#454634",
+                            "surface-container-lowest": "#ffffff",
+                            "emerald-accent": "#50C878",
+                            "primary-fixed": "#ffe088",
+                            "primary-fixed-dim": "#e9c349",
+                            "secondary-fixed": "#dae2ff",
+                            "tertiary": "#5e604d",
+                            "surface": "#fff8ef",
+                            "on-secondary-fixed": "#001946",
+                            "on-tertiary": "#ffffff",
+                            "surface-container": "#f5edde",
+                            "surface-tint": "#735c00",
+                            "outline-variant": "#d0c5af",
+                            "error": "#ba1a1a",
+                            "background": "#fff8ef",
+                            "tertiary-container": "#b4b49d",
+                            "secondary-fixed-dim": "#b1c5ff",
+                            "primary": "#735c00",
+                            "inverse-primary": "#e9c349",
+                            "on-secondary-fixed-variant": "#00419e",
+                            "surface-container-highest": "#e9e2d3",
+                            "on-secondary": "#ffffff",
+                            "inverse-on-surface": "#f8f0e1",
+                            "on-primary-container": "#554300",
+                            "inverse-surface": "#343026",
+                            "on-primary-fixed-variant": "#574500",
+                            "outline": "#7f7663",
+                            "surface-container-high": "#efe7d9",
+                            "surface-container-low": "#fbf3e4",
+                            "surface-bright": "#fff8ef",
+                            "on-surface-variant": "#4d4635",
+                            "tertiary-fixed": "#e4e4cc",
+                            "on-error": "#ffffff",
+                            "tertiary-fixed-dim": "#c8c8b0",
+                            "primary-container": "#d4af37",
+                            "on-tertiary-fixed-variant": "#474836"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.125rem",
+                            "lg": "0.25rem",
+                            "xl": "0.5rem",
+                            "full": "0.75rem"
+                    },
+                    "spacing": {
+                            "margin-desktop": "80px",
+                            "gutter": "24px",
+                            "unit": "8px",
+                            "margin-mobile": "20px",
+                            "max-width": "1440px"
+                    },
+                    "fontFamily": {
+                            "headline-display": ["Playfair Display"],
+                            "body-md": ["Montserrat"],
+                            "headline-lg-mobile": ["Playfair Display"],
+                            "headline-md": ["Playfair Display"],
+                            "headline-sm": ["Playfair Display"],
+                            "headline-lg": ["Playfair Display"],
+                            "label-caps": ["Inter"],
+                            "body-sm": ["Montserrat"],
+                            "body-lg": ["Montserrat"]
+                    },
+                    "fontSize": {
+                            "headline-display": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                            "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                            "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                            "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                            "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                            "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                            "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                            "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                            "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Montserrat', sans-serif; background-color: #fdf5e6; color: #1e1b13; }
+        h1, h2, h3, h4, h5, h6, .font-playfair { font-family: 'Playfair Display', serif; }
+        .glass-nav { background: rgba(253, 245, 230, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+        .ambient-shadow { box-shadow: 0 20px 40px rgba(37, 89, 189, 0.05); }
+        .premium-border { border: 1px solid #d4af37; }
+        .hover-lift { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .hover-lift:hover { transform: translateY(-4px); box-shadow: 0 30px 50px rgba(37, 89, 189, 0.08); }
+    </style>
+</head>
+<body class="bg-surface antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="bg-surface/80 dark:bg-surface-container/80 backdrop-blur-md full-width top-0 sticky z-50 border-b border-outline-variant/30 shadow-sm transition-all duration-300" id="main-nav">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-max-width mx-auto h-20 md:px-margin-desktop px-margin-mobile">
+<a class="flex items-center gap-2 group" href="#">
+<img alt="Luma Space Auto Logo" class="h-10 w-10 object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLvERFxezBnNvtFh51Hyh0lFPe7UcOcmPYgSd3T98ecBFK_3kI_eFH8SRATR36Nk6BTCNKCaPzEmsPgsz5Z48lb1599HAEDuhxfNcvuNjRuuVPLZfoo38J1rU4DcDeTvM_xRw1n8SxvaHctZNMqWdZECaaaaFMcDk322XS3HlMucfokqXdMIKaIkX-5ctCfqONEzH-tcfJ7r0qWw_YGPeooF5YvGAL5iq409o_-exQDedvS9ego7g8ZIDL4"/>
+<span class="font-headline-sm text-headline-sm font-semibold text-primary dark:text-primary-fixed group-hover:opacity-80 transition-opacity">Luma Space Auto</span>
+</a>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1 font-label-caps text-label-caps hover:opacity-80 transition-opacity" href="#beranda">Beranda</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-caps text-label-caps hover:opacity-80" href="#koleksi">Koleksi Mobil</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-caps text-label-caps hover:opacity-80" href="#keunggulan">Keunggulan</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-caps text-label-caps hover:opacity-80" href="#tentang">Tentang Kami</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-caps text-label-caps hover:opacity-80" href="#kontak">Kontak</a>
+</nav>
+<div class="hidden md:block">
+<a class="bg-secondary text-on-primary px-6 py-3 rounded hover:bg-secondary/90 transition-colors font-body-md text-body-md font-semibold flex items-center gap-2 active:scale-95 duration-150 ease-in-out" href="https://wa.me/62851941828" rel="noopener" target="_blank">
+<span class="">Hubungi Kami</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- Mobile menu button -->
+<button class="md:hidden text-on-surface p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative w-full min-h-[90vh] flex items-center pt-20 overflow-hidden" id="beranda">
+<div class="absolute inset-0 w-full h-full">
+<div class="absolute inset-0 bg-surface/40 z-10 mix-blend-overlay"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/80 to-transparent z-10 md:w-2/3"></div>
+<img alt="Hero Background" class="w-full h-full object-cover object-center absolute inset-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxurbSZmGOi_DeE4cfR-j3FZlrC1ryWgImqWq9cgFeLhW84ZgXQEnFmRR-8XzZyk2zs-ComJRscUB1SxMlugVBm4v3Tv5pLbMObxSS-kjPdZNMRGIVqG-qz5Ia_3ypROfv1-DYILy08qGX8mUQblkT_A2yvCJF1Elo9YUoGinynnuJVmfsr630Vb_Gq4ZgQOTqN8AYkagyEQpIEuZFXpmDGhki-q_0FJzDoCiFCuhGqat2tctnjahUUNwfSw-m4Lc8FtTKm7LQToY"/>
+</div>
+<div class="relative z-20 w-full max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-24">
+<div class="max-w-3xl">
+<span class="inline-block px-3 py-1 bg-primary-container text-on-primary-container font-label-caps text-label-caps rounded-full mb-6">Luminous Heritage</span>
+<h1 class="font-headline-display text-headline-lg-mobile md:text-headline-display text-on-surface mb-6 leading-tight">
+                    Temukan Mobil Keluarga Impian Anda dengan Tampilan Premium
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl">
+                    Dealer mobil lokal terpercaya untuk kebutuhan keluarga Indonesia. Pilihan mobil nyaman, elegan, dan siap membantu perjalanan harian Anda.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-emerald-accent text-on-primary px-8 py-4 rounded font-body-md font-semibold text-center flex items-center justify-center gap-2 hover:bg-emerald-accent/90 transition-all hover-lift" href="https://wa.me/62851941828">
+<span class="material-symbols-outlined">chat</span>
+                        Hubungi via WhatsApp
+                    </a>
+<a class="premium-border bg-transparent text-primary px-8 py-4 rounded font-body-md font-semibold text-center flex items-center justify-center hover:bg-primary/5 transition-all hover-lift" href="#koleksi">
+                        Lihat Koleksi Mobil
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Koleksi Mobil Section -->
+<section class="py-24 md:py-32 bg-surface-container-lowest" id="koleksi">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<span class="text-primary font-label-caps text-label-caps tracking-widest uppercase mb-4 block">Koleksi Kami</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">Pilihan Elegan untuk Keluarga</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden ambient-shadow hover-lift group border border-outline-variant/20">
+<div class="relative h-64 overflow-hidden bg-surface-variant">
+<img alt="Toyota Avanza" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuUKUQhM0P7EXLkknMziaSdI-yuTx6C1T983muov7nB07taIV0o_MPgYqzRBXas1O8-m0IFLg_pJwdh74Be3iFCGzffHSwOzqQccUwhBzBs2WM-ajU5vj45HCYHloE9wt_z1aZ82cT3-oreDxrh7EUCfLvQPl3SFOg_4weIJsA8hW0dPAwYO4pyv2-WyK2cCFvN9UqhwSOq1XFEeMrYbiiNbcDOxLyanJ_WC4-mnj25WMWs-S3GX4Bi_j8nQgavuTwro-uNbLvwfo"/>
+<div class="absolute top-4 left-4 bg-surface-container-highest/90 backdrop-blur text-on-surface px-3 py-1 rounded-full font-label-caps text-[10px]">Mobil Keluarga</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Toyota Avanza</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 h-12">Mobil keluarga andalan dengan kenyamanan ekstra.</p>
+<a class="w-full bg-secondary text-on-primary py-3 rounded font-body-sm font-semibold flex items-center justify-center gap-2 hover:bg-secondary/90 transition-colors" href="https://wa.me/62851941828?text=Halo,%20saya%20tertarik%20dengan%20Toyota%20Avanza.">
+<span class="material-symbols-outlined text-[18px]">directions_car</span>
+                            Tanya Unit Ini
+                        </a>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden ambient-shadow hover-lift group border border-outline-variant/20">
+<div class="relative h-64 overflow-hidden bg-surface-variant">
+<img alt="Mitsubishi Xpander" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9l2X-2ORSmKvZ0AZ2zJ0sXrvg85dK2rd8ZtprjOX9yNMtR2JfGpjlltBSAJhgSKNM0Xxezsf0fg6S-GYrGxUcD0mtlWHglaRlwv-5Pmq46Xvb0p09PhHZL7bMIv09Kkh1MsUGhCTLeLcIuY1gjq2oDpLHYvr9mOpqX3hRnixLNklnK3PdxNfX-8k2GTBYxwFoEvqwZTeLIDN4dIM4sF3-NgCDb3lIQuvLFEdeoY8RungfMc9hOr79UcPkXNmQ_vuHSSZgHQLfILE"/>
+<div class="absolute top-4 left-4 bg-surface-container-highest/90 backdrop-blur text-on-surface px-3 py-1 rounded-full font-label-caps text-[10px]">Mobil Keluarga</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Mitsubishi Xpander</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 h-12">Desain modern dan futuristik untuk keluarga aktif.</p>
+<a class="w-full bg-secondary text-on-primary py-3 rounded font-body-sm font-semibold flex items-center justify-center gap-2 hover:bg-secondary/90 transition-colors" href="https://wa.me/62851941828?text=Halo,%20saya%20tertarik%20dengan%20Mitsubishi%20Xpander.">
+<span class="material-symbols-outlined text-[18px]">directions_car</span>
+                            Tanya Unit Ini
+                        </a>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden ambient-shadow hover-lift group border border-outline-variant/20">
+<div class="relative h-64 overflow-hidden bg-surface-variant">
+<img alt="Toyota Innova" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxurbSZmGOi_DeE4cfR-j3FZlrC1ryWgImqWq9cgFeLhW84ZgXQEnFmRR-8XzZyk2zs-ComJRscUB1SxMlugVBm4v3Tv5pLbMObxSS-kjPdZNMRGIVqG-qz5Ia_3ypROfv1-DYILy08qGX8mUQblkT_A2yvCJF1Elo9YUoGinynnuJVmfsr630Vb_Gq4ZgQOTqN8AYkagyEQpIEuZFXpmDGhki-q_0FJzDoCiFCuhGqat2tctnjahUUNwfSw-m4Lc8FtTKm7LQToY"/>
+<div class="absolute top-4 left-4 bg-primary-container/90 backdrop-blur text-on-primary-container px-3 py-1 rounded-full font-label-caps text-[10px] premium-border">Premium</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Toyota Innova</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 h-12">Kenyamanan kelas atas untuk perjalanan keluarga Anda.</p>
+<a class="w-full bg-secondary text-on-primary py-3 rounded font-body-sm font-semibold flex items-center justify-center gap-2 hover:bg-secondary/90 transition-colors" href="https://wa.me/62851941828?text=Halo,%20saya%20tertarik%20dengan%20Toyota%20Innova.">
+<span class="material-symbols-outlined text-[18px]">directions_car</span>
+                            Tanya Unit Ini
+                        </a>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden ambient-shadow hover-lift group border border-outline-variant/20">
+<div class="relative h-64 overflow-hidden bg-surface-variant">
+<img alt="Suzuki Ertiga" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuUKUQhM0P7EXLkknMziaSdI-yuTx6C1T983muov7nB07taIV0o_MPgYqzRBXas1O8-m0IFLg_pJwdh74Be3iFCGzffHSwOzqQccUwhBzBs2WM-ajU5vj45HCYHloE9wt_z1aZ82cT3-oreDxrh7EUCfLvQPl3SFOg_4weIJsA8hW0dPAwYO4pyv2-WyK2cCFvN9UqhwSOq1XFEeMrYbiiNbcDOxLyanJ_WC4-mnj25WMWs-S3GX4Bi_j8nQgavuTwro-uNbLvwfo"/>
+<div class="absolute top-4 left-4 bg-surface-container-highest/90 backdrop-blur text-on-surface px-3 py-1 rounded-full font-label-caps text-[10px]">Mobil Keluarga</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Suzuki Ertiga</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 h-12">Pilihan cerdas dengan kabin luas dan hemat bahan bakar.</p>
+<a class="w-full bg-secondary text-on-primary py-3 rounded font-body-sm font-semibold flex items-center justify-center gap-2 hover:bg-secondary/90 transition-colors" href="https://wa.me/62851941828?text=Halo,%20saya%20tertarik%20dengan%20Suzuki%20Ertiga.">
+<span class="material-symbols-outlined text-[18px]">directions_car</span>
+                            Tanya Unit Ini
+                        </a>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden ambient-shadow hover-lift group border border-outline-variant/20">
+<div class="relative h-64 overflow-hidden bg-surface-variant">
+<img alt="Honda Mobilio" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9l2X-2ORSmKvZ0AZ2zJ0sXrvg85dK2rd8ZtprjOX9yNMtR2JfGpjlltBSAJhgSKNM0Xxezsf0fg6S-GYrGxUcD0mtlWHglaRlwv-5Pmq46Xvb0p09PhHZL7bMIv09Kkh1MsUGhCTLeLcIuY1gjq2oDpLHYvr9mOpqX3hRnixLNklnK3PdxNfX-8k2GTBYxwFoEvqwZTeLIDN4dIM4sF3-NgCDb3lIQuvLFEdeoY8RungfMc9hOr79UcPkXNmQ_vuHSSZgHQLfILE"/>
+<div class="absolute top-4 left-4 bg-surface-container-highest/90 backdrop-blur text-on-surface px-3 py-1 rounded-full font-label-caps text-[10px]">Mobil Keluarga</div>
+</div>
+<div class="p-8">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Honda Mobilio</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6 h-12">Performa tangguh dan desain sporty untuk perjalanan Anda.</p>
+<a class="w-full bg-secondary text-on-primary py-3 rounded font-body-sm font-semibold flex items-center justify-center gap-2 hover:bg-secondary/90 transition-colors" href="https://wa.me/62851941828?text=Halo,%20saya%20tertarik%20dengan%20Honda%20Mobilio.">
+<span class="material-symbols-outlined text-[18px]">directions_car</span>
+                            Tanya Unit Ini
+                        </a>
+</div>
+</div>
+</div>
+</div>
+</section><section class="py-24 md:py-32 bg-surface" id="keunggulan">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<span class="text-primary font-label-caps text-label-caps tracking-widest uppercase mb-4 block">Keunggulan</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">Mengapa Memilih Luma Space Auto?</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-8">
+<div class="flex flex-col items-center text-center p-6 rounded-xl bg-surface-container-low hover-lift">
+<span class="material-symbols-outlined text-primary text-3xl mb-4">family_restroom</span>
+<p class="font-body-md text-body-md font-semibold text-on-surface">Pilihan mobil keluarga populer</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 rounded-xl bg-surface-container-low hover-lift">
+<span class="material-symbols-outlined text-primary text-3xl mb-4">chat_bubble</span>
+<p class="font-body-md text-body-md font-semibold text-on-surface">Konsultasi mudah via WhatsApp</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 rounded-xl bg-surface-container-low hover-lift">
+<span class="material-symbols-outlined text-primary text-3xl mb-4">verified</span>
+<p class="font-body-md text-body-md font-semibold text-on-surface">Tampilan dealer premium dan terpercaya</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 rounded-xl bg-surface-container-low hover-lift">
+<span class="material-symbols-outlined text-primary text-3xl mb-4">directions_car</span>
+<p class="font-body-md text-body-md font-semibold text-on-surface">Cocok untuk kebutuhan harian keluarga</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 rounded-xl bg-surface-container-low hover-lift">
+<span class="material-symbols-outlined text-primary text-3xl mb-4">volunteer_activism</span>
+<p class="font-body-md text-body-md font-semibold text-on-surface">Proses tanya unit cepat dan ramah</p>
+</div>
+</div>
+</div>
+</section><section class="py-24 md:py-32 bg-surface-container-low" id="tentang">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="relative rounded-xl overflow-hidden h-96 shadow-lg">
+<img alt="Tentang Luma Space Auto" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxurbSZmGOi_DeE4cfR-j3FZlrC1ryWgImqWq9cgFeLhW84ZgXQEnFmRR-8XzZyk2zs-ComJRscUB1SxMlugVBm4v3Tv5pLbMObxSS-kjPdZNMRGIVqG-qz5Ia_3ypROfv1-DYILy08qGX8mUQblkT_A2yvCJF1Elo9YUoGinynnuJVmfsr630Vb_Gq4ZgQOTqN8AYkagyEQpIEuZFXpmDGhki-q_0FJzDoCiFCuhGqat2tctnjahUUNwfSw-m4Lc8FtTKm7LQToY"/>
+<div class="absolute inset-0 bg-primary/10"></div>
+</div>
+<div>
+<span class="text-primary font-label-caps text-label-caps tracking-widest uppercase mb-4 block">Tentang Kami</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-6">Modern, Terang, dan Profesional</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                    Luma Space Auto hadir sebagai contoh tampilan dealer mobil lokal yang modern, terang, dan profesional. Kami mengutamakan kesan premium, kemudahan informasi, dan komunikasi cepat untuk calon pelanggan. Untuk informasi lebih lanjut, silakan hubungi kami melalui WhatsApp, Instagram, atau kunjungi website resmi kami.
+                </p>
+<div class="flex gap-4">
+<a class="bg-secondary text-on-primary px-6 py-3 rounded font-body-md font-semibold hover:bg-secondary/90 transition-all" href="https://wa.me/62851941828">Hubungi Kami</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Mid-Page CTA Banner -->
+<section class="py-16 bg-primary-container text-on-primary-container">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+<div>
+<h2 class="font-headline-md text-headline-md mb-2">Butuh Mobil Keluarga yang Nyaman dan Terlihat Premium?</h2>
+<p class="font-body-lg text-body-lg opacity-90">Tim kami siap membantu Anda menemukan pilihan terbaik.</p>
+</div>
+<a class="bg-emerald-accent text-on-primary px-8 py-4 rounded font-body-md font-semibold flex items-center gap-2 hover:bg-emerald-accent/90 transition-all whitespace-nowrap hover-lift" href="https://wa.me/62851941828">
+<span class="material-symbols-outlined">chat</span>
+            Chat WhatsApp Sekarang
+        </a>
+</div>
+</section>
+<!-- Testimoni Pelanggan Section -->
+<section class="py-24 md:py-32 bg-surface-container-lowest" id="testimoni">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<span class="text-primary font-label-caps text-label-caps tracking-widest uppercase mb-4 block">Testimoni</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">Apa Kata Pelanggan Kami</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface p-8 rounded-xl border border-outline-variant/30 ambient-shadow">
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined fill-current text-[20px]">star</span>
+<span class="material-symbols-outlined fill-current text-[20px]">star</span>
+<span class="material-symbols-outlined fill-current text-[20px]">star</span>
+<span class="material-symbols-outlined fill-current text-[20px]">star</span>
+<span class="material-symbols-outlined fill-current text-[20px]">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic mb-6">"Pelayanan sangat ramah dan mobilnya benar-benar premium! Proses cepat dan tidak berbelit."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-highest rounded-full flex items-center justify-center font-headline-sm text-primary">B</div>
+<div>
+<p class="font-body-md font-semibold text-on-surface">Budi Santoso</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Wirausaha</p>
+</div>
+</div>
+</div>
+<div class="bg-surface p-8 rounded-xl border border-outline-variant/30 ambient-shadow">
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined fill-current text-[20px]">star</span>
+<span class="material-symbols-outlined fill-current text-[20px]">star</span>
+<span class="material-symbols-outlined fill-current text-[20px]">star</span>
+<span class="material-symbols-outlined fill-current text-[20px]">star</span>
+<span class="material-symbols-outlined fill-current text-[20px]">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic mb-6">"Pilihan mobil keluarganya sangat lengkap. Kondisi unit sangat terawat seperti baru. Terima kasih Luma Space!"</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-highest rounded-full flex items-center justify-center font-headline-sm text-primary">S</div>
+<div>
+<p class="font-body-md font-semibold text-on-surface">Siti Rahma</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Ibu Rumah Tangga</p>
+</div>
+</div>
+</div>
+<div class="bg-surface p-8 rounded-xl border border-outline-variant/30 ambient-shadow">
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined fill-current text-[20px]">star</span>
+<span class="material-symbols-outlined fill-current text-[20px]">star</span>
+<span class="material-symbols-outlined fill-current text-[20px]">star</span>
+<span class="material-symbols-outlined fill-current text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic mb-6">"Admin WhatsApp sangat responsif membalas pertanyaan. Berkunjung ke dealer juga nyaman sekali tempatnya."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-highest rounded-full flex items-center justify-center font-headline-sm text-primary">A</div>
+<div>
+<p class="font-body-md font-semibold text-on-surface">Andi Pratama</p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Pegawai Swasta</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Tanya Jawab (FAQ) Section -->
+<section class="py-24 md:py-32 bg-surface" id="faq">
+<div class="max-w-3xl mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<span class="text-primary font-label-caps text-label-caps tracking-widest uppercase mb-4 block">FAQ</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">Pertanyaan yang Sering Diajukan</h2>
+</div>
+<div class="space-y-4">
+<details class="group bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex items-center justify-between cursor-pointer p-6 font-body-lg font-semibold text-on-surface">
+                    Apakah bisa tukar tambah?
+                    <span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">expand_more</span>
+</summary>
+<div class="p-6 pt-0 font-body-md text-on-surface-variant">
+                    Tentu saja! Kami menerima layanan tukar tambah dengan harga yang kompetitif. Silakan bawa mobil lama Anda ke dealer kami untuk dilakukan pengecekan kondisi.
+                </div>
+</details>
+<details class="group bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex items-center justify-between cursor-pointer p-6 font-body-lg font-semibold text-on-surface">
+                    Bagaimana proses kredit?
+                    <span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">expand_more</span>
+</summary>
+<div class="p-6 pt-0 font-body-md text-on-surface-variant">
+                    Proses kredit sangat mudah. Kami bekerja sama dengan berbagai lembaga pembiayaan terkemuka. Cukup siapkan dokumen KTP, KK, dan NPWP, tim kami akan membantu proses approval Anda.
+                </div>
+</details>
+<details class="group bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex items-center justify-between cursor-pointer p-6 font-body-lg font-semibold text-on-surface">
+                    Apakah mobil mendapatkan garansi?
+                    <span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">expand_more</span>
+</summary>
+<div class="p-6 pt-0 font-body-md text-on-surface-variant">
+                    Ya, setiap unit mobil yang kami jual telah melewati proses inspeksi ketat dan dilengkapi dengan garansi mesin serta transmisi selama 1 tahun atau 20.000 km.
+                </div>
+</details>
+</div>
+</div>
+</section>
+<!-- Lokasi Section -->
+<section class="py-24 md:py-32 bg-surface-container-low" id="lokasi">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<span class="text-primary font-label-caps text-label-caps tracking-widest uppercase mb-4 block">Kunjungi Kami</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">Lokasi Dealer</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden">
+<div class="h-96 bg-surface-variant flex items-center justify-center p-8">
+<!-- Map Placeholder -->
+<div class="text-center">
+<span class="material-symbols-outlined text-4xl text-outline mb-2">map</span>
+<p class="font-body-md text-on-surface-variant">Google Map Placeholder</p>
+</div>
+</div>
+<div class="p-8 md:p-12">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-6">Luma Space Auto</h3>
+<div class="space-y-6">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary mt-1">location_on</span>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-1">Alamat</p>
+<p class="font-body-lg text-on-surface">Jl. Otomotif Raya No. 123,<br/>Jakarta Selatan, 12345</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary mt-1">schedule</span>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-1">Jam Operasional</p>
+<p class="font-body-md text-on-surface">Senin - Jumat: 08:00 - 18:00</p>
+<p class="font-body-md text-on-surface">Sabtu - Minggu: 09:00 - 16:00</p>
+</div>
+</div>
+</div>
+<a class="inline-block mt-8 premium-border bg-transparent text-primary px-8 py-3 rounded font-body-md font-semibold text-center hover:bg-primary/5 transition-all" href="https://wa.me/62851941828">
+                    Buat Janji Temu
+                </a>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 md:py-32 bg-surface" id="kontak">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="bg-surface-container-highest rounded-xl p-8 md:p-16 shadow-sm border border-outline-variant/30">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-8">Hubungi Kami</h2>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">call</span>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase">WhatsApp/Telepon</p>
+<p class="font-body-lg text-body-lg font-semibold text-on-surface">0851941828</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">language</span>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase">Website</p>
+<p class="font-body-lg text-body-lg font-semibold text-on-surface">lumaspace.web.id</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">share</span>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase">Instagram</p>
+<p class="font-body-lg text-body-lg font-semibold text-on-surface">@lumaspace.web.id</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col justify-center gap-4">
+<a class="bg-emerald-accent text-on-primary px-8 py-4 rounded font-body-md font-semibold text-center flex items-center justify-center gap-2 hover:bg-emerald-accent/90 transition-all" href="https://wa.me/62851941828">
+<span class="material-symbols-outlined">chat</span>
+                        Chat WhatsApp
+                    </a>
+<a class="bg-secondary text-on-primary px-8 py-4 rounded font-body-md font-semibold text-center flex items-center justify-center gap-2 hover:bg-secondary/90 transition-all" href="https://lumaspace.web.id">
+<span class="material-symbols-outlined">public</span>
+                        Kunjungi Website
+                    </a>
+<a class="premium-border bg-transparent text-primary px-8 py-4 rounded font-body-md font-semibold text-center flex items-center justify-center gap-2 hover:bg-primary/5 transition-all" href="#">
+<span class="material-symbols-outlined">photo_camera</span>
+                        Lihat Instagram
+                    </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Floating Action Button -->
+<a aria-label="Chat via WhatsApp" class="fixed bottom-8 right-8 z-50 bg-emerald-accent text-on-primary p-4 rounded-full shadow-lg hover:scale-105 transition-transform hover:shadow-xl flex items-center justify-center group" href="https://wa.me/62851941828">
+<span class="material-symbols-outlined text-3xl">chat</span>
+<span class="absolute right-full mr-4 bg-surface-container-highest text-on-surface px-3 py-1 rounded text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity font-body-sm pointer-events-none">Chat Kami</span>
+</a>
+</body></html>

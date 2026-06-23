@@ -1,26 +1,140 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
+/* ─── Tailwind v4 Design Tokens ─────────────────────────────────────────── */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Colors */
+  --color-on-primary:                   #ffffff;
+  --color-error-container:              #ffdad6;
+  --color-on-primary-fixed:             #241a00;
+  --color-silver-metallic:              #C0C0C0;
+  --color-secondary:                    #2559bd;
+  --color-charcoal-text:                #0A0A0A;
+  --color-on-background:                #1e1b13;
+  --color-on-tertiary-fixed:            #1b1d0e;
+  --color-surface-dim:                  #e1d9cb;
+  --color-surface-variant:              #e9e2d3;
+  --color-on-error-container:           #93000a;
+  --color-secondary-container:          #6c98ff;
+  --color-on-surface:                   #1e1b13;
+  --color-on-secondary-container:       #002f76;
+  --color-on-tertiary-container:        #454634;
+  --color-surface-container-lowest:     #ffffff;
+  --color-emerald-accent:               #50C878;
+  --color-primary-fixed:                #ffe088;
+  --color-primary-fixed-dim:            #e9c349;
+  --color-secondary-fixed:              #dae2ff;
+  --color-tertiary:                     #5e604d;
+  --color-surface:                      #fff8ef;
+  --color-on-secondary-fixed:           #001946;
+  --color-on-tertiary:                  #ffffff;
+  --color-surface-container:            #f5edde;
+  --color-surface-tint:                 #735c00;
+  --color-outline-variant:              #d0c5af;
+  --color-error:                        #ba1a1a;
+  --color-background:                   #fff8ef;
+  --color-tertiary-container:           #b4b49d;
+  --color-secondary-fixed-dim:          #b1c5ff;
+  --color-primary:                      #735c00;
+  --color-inverse-primary:              #e9c349;
+  --color-on-secondary-fixed-variant:   #00419e;
+  --color-surface-container-highest:    #e9e2d3;
+  --color-on-secondary:                 #ffffff;
+  --color-inverse-on-surface:           #f8f0e1;
+  --color-on-primary-container:         #554300;
+  --color-inverse-surface:              #343026;
+  --color-on-primary-fixed-variant:     #574500;
+  --color-outline:                      #7f7663;
+  --color-surface-container-high:       #efe7d9;
+  --color-surface-container-low:        #fbf3e4;
+  --color-surface-bright:               #fff8ef;
+  --color-on-surface-variant:           #4d4635;
+  --color-tertiary-fixed:               #e4e4cc;
+  --color-on-error:                     #ffffff;
+  --color-tertiary-fixed-dim:           #c8c8b0;
+  --color-primary-container:            #d4af37;
+  --color-on-tertiary-fixed-variant:    #474836;
+
+  /* Border radius */
+  --radius-DEFAULT:  0.125rem;
+  --radius-lg:       0.25rem;
+  --radius-xl:       0.5rem;
+  --radius-full:     0.75rem;
+
+  /* Spacing */
+  --spacing-margin-desktop:   80px;
+  --spacing-gutter:           24px;
+  --spacing-unit:             8px;
+  --spacing-margin-mobile:    20px;
+  --spacing-max-width:        1440px;
+
+  /* Font families */
+  --font-headline-display:      "Playfair Display", serif;
+  --font-headline-lg:           "Playfair Display", serif;
+  --font-headline-lg-mobile:    "Playfair Display", serif;
+  --font-headline-md:           "Playfair Display", serif;
+  --font-headline-sm:           "Playfair Display", serif;
+  --font-body-lg:               "Montserrat", sans-serif;
+  --font-body-md:               "Montserrat", sans-serif;
+  --font-body-sm:               "Montserrat", sans-serif;
+  --font-label-caps:            "Inter", sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* ─── Base Styles ────────────────────────────────────────────────────────── */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Montserrat", sans-serif;
+  background-color: #fff8ef;
+  color: #1e1b13;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Playfair Display", serif;
+}
+
+/* ─── Custom Utilities ───────────────────────────────────────────────────── */
+.glass-nav {
+  background: rgba(253, 245, 230, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.ambient-shadow {
+  box-shadow: 0 20px 40px rgba(37, 89, 189, 0.05);
+}
+
+.premium-border {
+  border: 1px solid #d4af37;
+}
+
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 30px 50px rgba(37, 89, 189, 0.08);
+}
+
+/* ─── Selection ──────────────────────────────────────────────────────────── */
+::selection {
+  background-color: #d4af37;
+  color: #554300;
+}
+
+/* ─── Smooth scroll ──────────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ─── FAQ Details / Accordion ────────────────────────────────────────────── */
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+.group-open\:rotate-180 {
+  --tw-rotate: 180deg;
+}
+
+details[open] .details-icon {
+  transform: rotate(180deg);
 }
